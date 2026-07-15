@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=1.1">
+
+<script src="script.js"></script>
+<script src="script.js?v=1.1"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMBA Engineering Technologies | Global Product Engineering Solutions</title>
+    <!-- Google Fonts & FontAwesome Infrastructure Links -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Device Adaptive Layout Banner -->
+    <div id="viewSuggestionPopup" class="corporate-popup">
+        <div class="popup-content">
+            <i class="fa-solid fa-circle-info popup-icon"></i>
+            <p id="popupText">Desktop visualization optimized. <span class="popup-link" onclick="triggerAutoViewSwitch()">Switch to Mobile Layout?</span></p>
+            <button class="popup-close" onclick="closePopup()">&times;</button>
+        </div>
+    </div>
+
+    <div class="workspace" id="viewModeContainer">
+        <div class="iframe-container">
+            <div class="site-wrapper">
+
+                <!-- Header Brand Navigation Core with Reference Dropdowns -->
+                <header>
+                    <div class="logo" onclick="navigateTo('home')">
+                        <div class="animated-logo-container">
+                            <img src="KMBA-1.webp" alt="KMBA Business Logo" class="mini-logo-img">
+                        </div>
+                        <span class="brand-text">KMBA <small> ENGINEERING TECHNOLOGIES</small></span>
+                    </div>
+                    
+                    <nav id="siteNav">
+                        <!-- Home link -->
+                        <div class="nav-item-wrapper">
+                            <a href="#home" class="nav-link active" onclick="navigateTo('home')">Home</a>
+                        </div>
+
+                       
+                        <!-- Engineering Capabilities with Industries Dropdown Look -->
+                        <div class="nav-item-wrapper dropdown-trigger-node">
+                            <a href="index1.html" class="nav-link" onclick="navigateTo('services')">
+                                Engineering Services <i class="fa-solid fa-chevron-down nav-arrow"></i>
+                            </a>
+                            <!-- Swipe Dropdown Panel Based on Reference Image (1) -->
+                           
+                        </div>
+
+                      
+
+                    <div class="mobile-nav-toggle" id="hamburger-toggle-btn" onclick="toggleMobileMenu()">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </header>
+
+                <!-- Mobile Overlay Context Menu with Expandable Accordions -->
+                <div class="mobile-menu-overlay" id="mobileMenu">
+                    <a href="#home" onclick="navigateTo('home'); toggleMobileMenu();">Home</a>
+                    
+                    <div class="mobile-menu-divider"></div>
+                    <p class="mobile-group-lbl">Engineering Services</p>
+                    <a href="index1.html" class="sub-m-link" onclick="navigateToContextualTarget('services', 'Automotive'); toggleMobileMenu();">— Automotive </a>
+                    <a href="index1.html" class="sub-m-link" onclick="navigateToContextualTarget('services', 'Industrial Heavy Machinery'); toggleMobileMenu();">— Heavy Machinery</a>
+                    <a href="index1.html" class="sub-m-link" onclick="navigateToContextualTarget('services', 'Aerospace'); toggleMobileMenu();">— contact us</a>
+                    
+                    <div class="mobile-menu-divider"></div>
+                    <p class="mobile-group-lbl">R&D Projects</p>
+                    <a href="#gallery" class="sub-m-link" onclick="navigateToContextualTarget('gallery', 'Engineering R&D'); toggleMobileMenu();">— Engineering and R&D</a>
+                    <a href="#gallery" class="sub-m-link" onclick="navigateToContextualTarget('gallery', 'Digital Enterprise'); toggleMobileMenu();">— Digital Enterprise</a>
+                    <a href="#gallery" class="sub-m-link" onclick="navigateToContextualTarget('gallery', 'Embedded Systems'); toggleMobileMenu();">— Embedded & AI Node</a>
+                    
+                    <div class="mobile-menu-divider"></div>
+                    <a href="#training" onclick="navigateTo('training'); toggleMobileMenu();">Global Training Academy</a>
+                    <a href="#contact" onclick="navigateTo('contact'); toggleMobileMenu();">Contact Us</a>
+                </div>
+
+                <!-- Home / Hero Infrastructure Section -->
+                <section id="home-sec" class="web-section active-section">
+                    <div class="hero-center-container">
+                        <div class="centered-corporate-logo">
+                            <div class="logo-accent-ring"></div>
+                            <img src="KMBA-1.webp" alt="KMBA Engineering Technologies Professional Brand Logo" class="main-center-logo animated-hero-logo">
+                        </div>
+                        
+                        <div class="hero-brand-title">
+                            <h1 class="themed-header-text">KMBA ENGINEERING TECHNOLOGIES</h1>
+                            <p class="hero-tagline">Strategic Product Engineering & Digital Transformation Solutions</p>
+                            <a href="index1.html" class="nav-link" onclick="navigateTo('services')"></a>
+
+
+                
+                        </div>
+
+
+                        <!-- PLACE THIS DIRECTLY BELOW YOUR HERO TAGLINE PARAGRAPH -->
+<div class="center-cta-wrapper">
+    <a href="index1.html" class="premium-explore-btn">
+        <span class="btn-shimmer-effect"></span>
+        <span class="btn-pulse-ring"></span>
+        <span class="btn-label-text">EXPLORE OUR SERVICES</span>
+        <div class="btn-arrow-box">
+            <i class="fa-solid fa-arrow-right arrow-moving"></i>
+        </div>
+    </a>
+</div>
+
+                        <div class="hero-split-grid">
+                            <div class="corporate-card text-left">
+                                <div class="badge" style="margin-bottom: 15px;">ESTD 2023 | GLOBAL OPERATIONS</div>
+                                <p class="lead-text">KMBA Engineering Technologies Private Ltd. is a premier global engineering design and product lifecycle solutions provider. We deliver industry-leading product innovation across Automotive, Aerospace, Defense, Industrial Heavy Machinery, and Advanced Manufacturing ecosystems.</p>
+                                <div class="badge-row">
+                                    <div class="badge"><i class="fa-solid fa-square-check"></i> Make in India Initiative</div>
+                                    <div class="badge"><i class="fa-solid fa-chart-line"></i> Global Delivery Model</div>
+                                    
+                                    <div class="vision-mission-box">
+                                        <strong>Our Vision:</strong> Pioneering advanced engineering solutions and disruptive design technologies for a sustainable global future, empowering enterprises to lead through innovation.
+                                    </div>
+                                    <div class="vision-mission-box">
+                                        <strong>Our Mission:</strong> Delivering world-class turnkey engineering services that enhance operational efficiency while building unmatched client trust through transparency, security, and execution excellence.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="corporate-card engineering-blueprint-card">
+                                <img src="Cabintilting02.webp" alt="Automotive and Aerospace Mechanical Blueprint Model" class="blueprint-graphic">
+                                <div class="blueprint-overlay-text">ER&D CENTRE OF EXCELLENCE</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Services Matrix Infrastructure Section -->
+                <section id="services-sec" class="web-section">
+                    <h2 class="section-title">Core Competency Matrix</h2>
+                    <p class="section-subtitle">Comprehensive product lifecycle management and technological consulting scaled for global OEMs.</p>
+                    
+                    <div class="grid-3">
+                        <div class="corporate-card" id="context-Engineering-R-D">
+                            <div class="icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h3>Engineering R&D Services</h3>
+                            <p>End-to-end CAD/CAE development structures. Parametric modeling, comprehensive finite element structural simulation (FEA), kinematics, value engineering, and reverse engineering solutions.</p>
+                            <div class="tag-list">
+                                <span class="tag">Product Design</span><span class="tag">CAE / Simulation</span><span class="tag">FEA Analysis</span>
+                            </div>
+                        </div>
+
+                        <div class="corporate-card" id="context-Automotive">
+                            <div class="icon-box"><i class="fa-solid fa-car-side"></i></div>
+                            <h3>Automotive & Mobility Systems</h3>
+                            <p>Enabling next-generation commercial vehicle platforms, electric mobility (EV architectures), and specialized defense tactical assets. Helping global OEMs build smarter, cleaner, and safer ecosystems.</p>
+                            <div class="tag-list">
+                                <span class="tag">M&HCV Architecture</span><span class="tag">E-Mobility EV</span><span class="tag">Defense Solutions</span>
+                            </div>
+                        </div>
+
+                        <div class="corporate-card" id="context-Industrial-Heavy-Machinery">
+                            <div class="icon-box"><i class="fa-solid fa-industry"></i></div>
+                            <h3>Industrial Heavy Machinery</h3>
+                            <p>Optimizing heavy manufacturing machinery, industrial equipment, and tool layouts digitally. We compress development cycles, reduce systemic friction, and engineer automated plant layouts.</p>
+                            <div class="tag-list">
+                                <span class="tag">Digital Enterprise</span><span class="tag">VAVE Engineering</span><span class="tag">Automation Layouts</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                
+                
+
+                <!-- Enterprise Contact Portal Section -->
+            
+
+
+
+
+
+                <!-- Footer Operations Section -->
+                <footer>
+                                     
+                   
+               <a href="index3.html" class="footer-link">PRIVACY POLICY, MODERN SLAVERY ACT</a>
+
+                    <p>&copy; 2023 KMBA Engineering Technologies Private Limited. All Rights Reserved. Subject to Global Compliance Metrics.</p>
+                    
+                </footer>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
